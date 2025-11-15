@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="regForm">
+
+        <!-- Name -->
+        <label>Name:</label>
+        <input type="text" id="name">
+        <div class="error" id="nameError"></div>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="text" id="email">
+        <div class="error" id="emailError"></div>
+
+        <!-- Password -->
+        <label>Password:</label>
+        <input type="password" id="password">
+        <div class="error" id="passwordError"></div>
+
+        <!-- Submit -->
+        <button type="submit" id="submitBtn" disabled>Register</button>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
